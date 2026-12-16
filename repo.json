@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-virtual-live-select",
+  "kind": "virtual_live",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-virtual-live-select/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-virtual-live-select/",
+  "status": "planned"
+}
